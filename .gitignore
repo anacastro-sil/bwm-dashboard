@@ -1,0 +1,5 @@
+*.xlsx
+*.pyc
+__pycache__/
+chartjs_cached.min.js
+*.csv
